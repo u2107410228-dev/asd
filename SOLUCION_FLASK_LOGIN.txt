@@ -1,0 +1,36 @@
+SOLUCION TEMPORAL APLICADA - FLASK-LOGIN
+
+=== PROBLEMA RESUELTO ===
+El error "@login_required" ha sido solucionado temporalmente.
+
+=== CAMBIOS REALIZADOS ===
+1. Se han comentado todos los decoradores @login_required
+2. Se ha comentado la importación de Flask-Login
+3. Se ha comentado la configuración de LoginManager
+4. Se ha comentado la clase User y user_loader
+
+=== ESTADO ACTUAL ===
+- La aplicacion se ejecutara sin sistema de autenticacion
+- Todas las rutas seran accesibles sin login
+- La funcionalidad Navision seguira funcionando
+
+=== PARA ACTIVAR AUTENTICACION COMPLETA ===
+1. Instalar Flask-Login:
+   pip install Flask-Login
+
+2. Descomentar en app.py:
+   - Import de Flask-Login (linea 7)
+   - Configuracion de LoginManager
+   - Clase User
+   - user_loader function
+   - Todos los decoradores @login_required
+
+=== COMANDOS PARA PROBAR ===
+1. Ejecutar: python app.py
+2. Abrir: http://localhost:5000
+3. Probar Navision: http://localhost:5000/navision
+
+=== PROXIMOS PASOS ===
+1. Probar la aplicacion sin autenticacion
+2. Configurar Navision con: python crear_config_navision.py
+3. Si desea autenticacion, instalar Flask-Login y descomentar el codigo

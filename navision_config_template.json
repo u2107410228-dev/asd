@@ -1,0 +1,7 @@
+{
+  "connection_type": "",
+  "navision_url": "",
+  "company_name": "",
+  "sync_interval_minutes": 60,
+  "auto_sync": true
+}
